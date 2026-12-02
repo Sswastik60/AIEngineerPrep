@@ -1,0 +1,9 @@
+LLMs=Large language models understand and geerate humal level language using next token prediction training bias ,softwares wrapped around models
+EMBEDDING=Vector repersentation capture patterns in data,grouped together in a vector space based on commonality.
+TRAINING =to recognise patterns and make predictions when exposed to a dataset,feed data take output aanalyse it refine and then use techniques like gradient desccents and etc to fine tune the model and increase accuracy.
+INFERENCE=process of generating an output using a trained model.
+VECTORDATABASES =It is used to store and search embeddings,used for similarity search and retrieving relevant information.approximate nearest neighbor (ANN) search to efficiently handle large datasets, ensuring quick and accurate retrieval even at scale.
+AGENTS=In AI engineering, "agents" refer to autonomous systems or components that can perceive their environment, make decisions, and take actions to achieve specific goals. 
+RAG=retrieval AUGMENTED generation combines information retrieval with language generation to create more accurate, contextually relevant outputs It works by first retrieving relevant data from a knowledge base or external source, then using a language model to generate a response based on that information.
+CONTEXT WINDOW =The context window is the amount of text an LLM can process in a single request, measured in tokens
+
