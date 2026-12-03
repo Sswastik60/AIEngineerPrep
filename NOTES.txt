@@ -28,4 +28,12 @@ CORE LLM ELEMENTS:
     REPITITION PENALTIES:discourage LLMs from repeating words or phrases by reducing the probability of selecting previously used tokens
 
 
+PROMPT ENGINEERING:
+    INPUT FORMAT:nput format in prompt engineering deals with how you structure and present your prompt to a large language model (LLM)
+    SYSTEM PROMPTING: sets the overall context, purpose, and operational guidelines for LLMs
+    ROLE AND BEHAVIOUR:
+    CONTEXT:Contextual prompting provides specific background information or situational details relevant to the current task
+    CONSTRAINTS:
+    
 
+    

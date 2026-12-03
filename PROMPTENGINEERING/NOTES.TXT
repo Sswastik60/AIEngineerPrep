@@ -1,0 +1,7 @@
+Two types of LLMs: A base LLM predicts the next text, while an instruction-tuned LLM is trained to follow instructions and is generally easier to use for applications.
+
+Better prompts need clear instructions: Specify the task, context, desired tone, and relevant information—like explaining a task to a capable person who doesn’t know your requirements.
+
+ZERO SHOT PROMPTING: no output example is given to the model before pretraining
+
+FEW SHOT :small number of input output pairs is given to the model while training in th
