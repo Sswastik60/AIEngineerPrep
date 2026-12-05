@@ -1,1 +1,18 @@
 system role and temperature important
+role ,content 
+
+SYSTEM :role/post is altered for same org and difeerent posts
+role->System used to set the behaviour of the model
+
+example -
+role 1->system DEVELOPER
+role 2->system ARCHITECT
+role 3 ->system SENIOR LEVEL ARCHITECT 
+this all sets the perspective and reliability through out the profession real posts can be assigned to all the llm or models 
+has real world impact
+
+TEMPERATURE:personality degree of randomness for different agents
+generally in groq {0,1,2} the more the number the more the creativity 
+increases randomness 
+TEMPERATURE 2: Sunday Monday Andey
+
