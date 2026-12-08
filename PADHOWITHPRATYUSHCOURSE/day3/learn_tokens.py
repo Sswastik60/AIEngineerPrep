@@ -21,4 +21,5 @@ for prompt in prompts:
     usage = response.usage
     print(f"Prompt: {prompt}-->your token usage is: {usage.prompt_tokens} prompt tokens, {usage.completion_tokens} completion tokens, {usage.total_tokens} total tokens ,finishh_reason: {response.choices[0].finish_reason}")
     print("----------------------------------------------------------------------")
+    # Token usage is calculated based on the number of tokens in the prompt and the number of tokens in the completion. The total token usage is the sum of prompt tokens and completion tokens. The finish_reason indicates why the model stopped generating text, which can be "stop", "length", or other reasons.
 
