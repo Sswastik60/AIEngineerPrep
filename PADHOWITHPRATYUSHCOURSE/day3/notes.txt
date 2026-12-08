@@ -1,0 +1,6 @@
+Token = frequently used common words tha can be reused
+Words are broken into tokens which are understood by the llm
+This is how llms charge TOKENISATION
+total token = prompt token + completition token 
+finish reason =stop means the llm gave the complete response and
+finish_reason = length => it had more to give but we ended the token early 
