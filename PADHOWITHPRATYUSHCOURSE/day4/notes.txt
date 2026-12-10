@@ -1,2 +1,3 @@
 project ai agent->output ->code output 
 resume parser project 
+string parsing is very difficult whoch can be eased with the use of llms    
