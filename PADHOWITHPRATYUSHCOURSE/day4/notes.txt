@@ -1,3 +1,47 @@
 project ai agent->output ->code output 
 resume parser project 
-string parsing is very difficult whoch can be eased with the use of llms    
+string parsing is very difficult which can be eased with the use of JSON
+
+JSON:
+java script object notation
+this makes information extraction easier 
+Structured output
+
+PYDANTIC:
+library to convert the llm output to JSON format
+
+from pydantic import BaseModel
+
+class Ticket (BaseModel):
+    //give what ar ethe things required
+    name:string
+    email:string
+    category:string
+
+schema=Ticket.model.json.schema()//framework
+
+//RESPONSE FORMAT
+reponse_format={
+    "type":"json_object"
+}
+
+//SYSYTEM PROMPT
+message_System={
+    "role":"system",
+    "content":"system_prompt"
+}
+
+system_prompt:f'''
+return output in json format matching this schema{schema}
+'''
+
+test="commplain"
+message={
+    "role":"user"
+    "content": "prompt"
+}
+
+message=[message_system,message]
+
+
+
