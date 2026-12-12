@@ -1,0 +1,15 @@
+Kabir Rao
+Fictional resume for testing
+
+SKILLS
+Java, JavaScript, React, HTML, CSS
+
+EXPERIENCE
+3 years as a Frontend Developer at Pixel Works.
+
+PROJECTS
+E-commerce Website: Built a React shopping interface.
+Portfolio Website: Designed responsive web pages.
+
+EDUCATION
+B.Tech in Information Technology, 2022

@@ -1,0 +1,15 @@
+Rohan Verma
+Fictional resume for testing
+
+SKILLS
+SQL, Python, Pandas, Machine Learning, Excel, Git
+
+EXPERIENCE
+4 years as a Data Analyst at Northstar Solutions.
+
+PROJECTS
+Sales Forecasting: Predicted sales using machine learning and Python.
+Customer Analytics: Used SQL and Pandas to analyse customer behaviour.
+
+EDUCATION
+B.Tech in Computer Science, 2021

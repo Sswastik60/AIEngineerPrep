@@ -1,0 +1,15 @@
+Aarav Sharma
+Fictional resume for testing
+
+SKILLS
+Python, SQL, Pandas, Machine Learning, Git
+
+EXPERIENCE
+2 years as a Data Analyst at Bright Analytics.
+
+PROJECTS
+Sales Forecasting: Built a machine learning model using Python and SQL.
+Customer Dashboard: Analysed customer data with Pandas.
+
+EDUCATION
+B.Tech in Computer Science, 2023

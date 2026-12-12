@@ -1,0 +1,14 @@
+POSITION: Data Analyst
+
+REQUIRED SKILLS
+Python
+SQL
+Pandas
+Machine Learning
+Git
+
+MINIMUM EXPERIENCE
+2 years of relevant experience
+
+REQUIRED PROJECT
+Sales Forecasting
