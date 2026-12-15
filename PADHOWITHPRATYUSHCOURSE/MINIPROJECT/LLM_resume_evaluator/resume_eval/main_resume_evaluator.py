@@ -2,7 +2,6 @@ import os
 import json
 from pathlib import Path
 from typing import Literal
-
 from dotenv import load_dotenv
 from groq import Groq
 from pydantic import BaseModel, Field
