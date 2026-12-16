@@ -190,3 +190,4 @@ rank = 1
 for item in all_evaluations:
     print(f"{rank}. {item.candidate_name} -> {item.overall_score}/100 ({item.fit_level})")
     rank += 1
+# completed mini project 1
